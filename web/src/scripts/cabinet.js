@@ -461,7 +461,7 @@ async function renderReminders(box) {
                     if (button.kind === "cabinet") {
                         const tab = reminderTab(button.target);
                         if (tab) openTab(tab);
-                        else window.open(`https://cabinet.darkprincepanel.ru/${button.target.replace(/^\//, "")}`, "_blank", "noopener");
+                        else window.open(`https://cabinet.dprince.online/${button.target.replace(/^\//, "")}`, "_blank", "noopener");
                     } else {
                         window.open(button.target, "_blank", "noopener");
                     }
