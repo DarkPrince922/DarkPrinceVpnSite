@@ -1,19 +1,19 @@
 {
   "android": {
     "file": "downloads/DarkPrinceVPN.apk",
-    "version": "3.0.0",
-    "size": "48 МБ",
-    "date": "16.11.2026"
+    "version": "3.0.3",
+    "size": "46.6 МБ",
+    "date": "25.12.2026"
   },
   "windows": {
     "file": "downloads/DarkPrinceVPN-setup.exe",
-    "version": "2.0.1",
+    "version": "2.0.3",
     "size": "17.5 МБ",
-    "date": "17.11.2026"
+    "date": "25.12.2026"
   },
   "linux": {
-    "version": "2.0.1",
-    "date": "17.11.2026",
+    "version": "2.0.3",
+    "date": "25.12.2026",
     "builds": {
       "arch": {
         "file": "downloads/DarkPrinceVPN.pkg.tar.zst",
@@ -21,7 +21,7 @@
       },
       "deb": {
         "file": "downloads/DarkPrinceVPN.deb",
-        "size": "25.3 МБ"
+        "size": "25.4 МБ"
       },
       "appimage": {
         "file": "downloads/DarkPrinceVPN.AppImage",
